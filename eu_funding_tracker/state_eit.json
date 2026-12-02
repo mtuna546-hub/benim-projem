@@ -9,6 +9,7 @@
   "https://www.eit.europa.eu/our-activities/opportunities/2027-european-prize-women-innovators-apply-now",
   "https://www.eit.europa.eu/our-activities/opportunities/catalyse-neb-2027-open-call",
   "https://www.eit.europa.eu/our-activities/opportunities/eit-higher-education-initiative-call-proposals-2026",
+  "https://www.eit.europa.eu/our-activities/opportunities/eit-regional-innovation-booster-poland-open-call-202627",
   "https://www.eit.europa.eu/our-activities/opportunities/enhance-neb-open-call-2027",
   "https://www.eit.europa.eu/our-activities/opportunities/factoryx-2026-2027-open-call",
   "https://www.eit.europa.eu/our-activities/opportunities/financial-support-startups-open-call-2026",
@@ -17,7 +18,9 @@
   "https://www.eit.europa.eu/our-activities/opportunities/new-ventures-creative-tech-spark",
   "https://www.eit.europa.eu/our-activities/opportunities/open-call-implementing-participants-empowering-women-agrifood-ewa",
   "https://www.eit.europa.eu/our-activities/opportunities/proof-concept-technology-validation-call",
+  "https://www.eit.europa.eu/our-activities/opportunities/resilience-roadmaps",
   "https://www.eit.europa.eu/our-activities/opportunities/rocket-2027-take-your-startup-new-european-market",
+  "https://www.eit.europa.eu/our-activities/opportunities/seasonal-schools-and-continuous-professional-development-courses",
   "https://www.eit.europa.eu/our-activities/opportunities/seedbed-venture-catalyst-call-startups",
   "https://www.eit.europa.eu/our-activities/opportunities/seedbed-venture-catalyst-call-startups-0",
   "https://www.eit.europa.eu/our-activities/opportunities/sme-market-expansion-open-call-2027",
@@ -41,6 +44,7 @@
   "https://28digital.eu/fileadmin/2022/calls-tenders/EIT-Community-Call-innovative-startups-scaleups-SMEs-Water-Scarcity-Europe.pdf",
   "https://28digital.eu/fileadmin/2022/calls-tenders/EIT-Cross-KIC-Initiative_Finding-Innovative-Solutions-Water-Scarcity-Southern-Europe.pdf",
   "https://28digital.eu/our-messages/calls-tenders/accountancy-and-financial-services-tender-2024/",
+  "https://28digital.eu/our-messages/calls-tenders/call-for-proposal-summer-schools-2027/",
   "https://28digital.eu/our-messages/calls-tenders/call-for-proposal-venture-incubation-program-2026/",
   "https://28digital.eu/our-messages/calls-tenders/design-of-the-master-programme-in-business-excellence/",
   "https://28digital.eu/our-messages/calls-tenders/design-of-the-master-programme-in-data-science-with-specialization-in-sustainability/",
@@ -67,8 +71,12 @@
   "https://innoenergy.com/startups/value-added-support/"
  ],
  "eit_rawmaterials": [
+  "https://eitrawmaterials.eu/call-ris-projects",
   "https://eitrawmaterials.eu/call-ris-projects-ris-capacity-building-and-ris-innovation",
-  "https://eitrawmaterials.eu/kava-call-13"
+  "https://eitrawmaterials.eu/events/girls-go-stem-teacher-awards-webinar-2026",
+  "https://eitrawmaterials.eu/kava-call-13",
+  "https://eitrawmaterials.eu/newsroom/success-stories/how-girls-go-stem-helped-bulgarian-student-maria-metodieva-turn-new-skills",
+  "https://eitrawmaterials.eu/spotlight/eit-hei-launches-eu40-million-call-strengthen-europes-innovation-ecosystem"
  ],
  "eit_urbanmobility": [
   "https://www.eiturbanmobility.eu/call-results-statistics-2023/",
