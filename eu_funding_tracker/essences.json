@@ -322,5 +322,81 @@
  "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage": {
   "text": "Konu sınırı olmayan EIC Pathfinder Open: bilimsel atılıma dayanan, sorun odaklı derin teknoloji (deep tech) projelerini destekler. Bilim insanı, mühendis ve girişimcilerin birlikte çalışması ve tasarla-üret-test et-öğren döngüsü öne çıkar. İki aşamalı, lump sum EIC hibesidir; proje başı 1–5 M€.",
   "date": "2026-11-18"
+ },
+ "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA": {
+  "text": "Kuantum çipleri için yardımcı teknolojiler: kontrol ve okuma elektroniği, birlikte paketleme, heterojen/monolitik entegrasyon. Alt sistemlerin en az iki kuantum platformunda kullanılabilirliği ve pilot hat/MPW üretimleriyle üretilebilirlik kanıtı istenir. AB içi tedarik zinciri öne çıkar.",
+  "date": "2026-12-02"
+ },
+ "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA": {
+  "text": "Chips JU altında, Avrupa bulut tabanlı yarı iletken Tasarım Platformu'na entegre bir kuantum tasarım tesisi ve birden çok platform için birlikte çalışabilir kuantum tasarım araçları geliştirmeyi hedefler. Ortak PDK referansları ve KOBİ'lerin kolay erişimi öne çıkar; açık kaynak bileşenler teşvik edilir.",
+  "date": "2026-12-02"
+ },
+ "HORIZON-JU-EUROHPC-2026-AIFSW-15": {
+  "text": "AI Factories için piyasaya hazır, egemen ve açık kaynak bir yapay zekâ yazılım yığını geliştirmeyi hedefler: iş yükü orkestrasyonu, veri yönetimi, güvenlik ve doğrulama, dinamik ölçekleme. Modellerin ve veri setlerinin farklı AI Factory'ler arasında taşınabilirliği öne çıkar. Bilgisayar mühendisliği için uygundur.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR": {
+  "text": "Jean Monnet Kürsüsü: AB çalışmalarında uzmanlaşmış bir profesör için üç yıllık öğretim pozisyonu. Kürsü sahibi yılda en az 90 saat ders verir; ek ders saatleri için destek ekibi kurulabilir. Lump sum Erasmus+ çağrısıdır; AB hukuku, iktisat ve uluslararası ilişkiler için uygundur.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-JMO-2027-NETWORKS-HEI-EU-EDU-CUL": {
+  "text": "Jean Monnet Ağı: ortakların araştırma bulgularını, ders içeriklerini ve yayınlarını paylaştığı, akran değerlendirmesi yaptığı büyük tematik yükseköğretim ağı. Koordinatör en yenilikçi sonuçları Komisyon'a düzenli olarak sunar. Bu yıl iç ve dış politika için birer ağ desteklenir; lump sum Erasmus+ çağrısıdır. Konu: Avrupa'da entegrasyon ve işbirliği için eğitim ve kültürün rolü.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-CANADA": {
+  "text": "Jean Monnet Ağı: ortakların araştırma bulgularını, ders içeriklerini ve yayınlarını paylaştığı, akran değerlendirmesi yaptığı büyük tematik yükseköğretim ağı. Koordinatör en yenilikçi sonuçları Komisyon'a düzenli olarak sunar. Bu yıl iç ve dış politika için birer ağ desteklenir; lump sum Erasmus+ çağrısıdır. Konu: AB-Kanada ilişkileri.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE": {
+  "text": "Jean Monnet Modülü: AB çalışmaları alanında, üç yıl boyunca yılda en az 40 saatlik kısa öğretim programı veya ders. Tek bir disipline odaklanabilir ya da çok disiplinli olabilir; kısa uzmanlık veya yaz okulu biçiminde de yapılabilir. Lump sum Erasmus+ çağrısıdır.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-MLD": {
+  "text": "Jean Monnet Ağı: ortakların araştırma bulgularını, ders içeriklerini ve yayınlarını paylaştığı, akran değerlendirmesi yaptığı büyük tematik yükseköğretim ağı. Koordinatör en yenilikçi sonuçları Komisyon'a düzenli olarak sunar. Bu yıl iç ve dış politika için birer ağ desteklenir; lump sum Erasmus+ çağrısıdır. Konu: AB-Ukrayna-Moldova ilişkileri.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-JMO-2027-HEI-TCH-RSCH-CoE": {
+  "text": "Jean Monnet Mükemmeliyet Merkezi: AB konularında disiplinlerarası uzmanlığı bir araya getiren ve ortak uluslararası faaliyetler yürüten bilgi merkezi. AB konularıyla ilgilenmeyen fakültelerin öğrencilerine, politika yapıcılara ve sivil topluma ulaşmak öne çıkar. Lump sum Erasmus+ çağrısıdır.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-JMO-2027-NETWORKS-HEI-EU-DIG-ECO": {
+  "text": "Jean Monnet Ağı: ortakların araştırma bulgularını, ders içeriklerini ve yayınlarını paylaştığı, akran değerlendirmesi yaptığı büyük tematik yükseköğretim ağı. Koordinatör en yenilikçi sonuçları Komisyon'a düzenli olarak sunar. Bu yıl iç ve dış politika için birer ağ desteklenir; lump sum Erasmus+ çağrısıdır. Konu: Avrupa'nın stratejik özerkliği, dijital ve ekonomik bağımsızlık.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan birden çok bölgedeki üçüncü ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-REGION-2": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan Doğu Komşuluk ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-REGION-1": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan Batı Balkan ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-REGION-3": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan Güney Akdeniz ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-REGION-8a": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan Pasifik ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-REGION-11": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan Karayip ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-REGION-6": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan Orta Asya ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-REGION-7a": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan Orta Doğu ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
+ },
+ "ERASMUS-EDU-2027-CBHE-REGION-5a": {
+  "text": "Yükseköğretimde Kapasite Geliştirme (CBHE): programla ilişkili olmayan Asya ülkelerindeki üniversiteleri ve yükseköğretim sistemlerini güçlendiren uluslararası ortaklıklar. SKA ve Paris Anlaşması ile uyumlu, Komisyon'un 5 önceliğine katkı beklenir. 2027 toplam bütçe ~106 M€; Türkiye program ülkesi olarak ortak olabilir.",
+  "date": "2026-12-02"
  }
 }
