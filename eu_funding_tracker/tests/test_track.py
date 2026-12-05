@@ -356,6 +356,8 @@ class TrackTest(unittest.TestCase):
                           "url": ["https://ec.europa.eu/.../competitive-calls-cs/123"],
                           "descriptionByte": ["Funding for SMEs deploying machine learning in manufacturing."]}},
             {"metadata": {"identifier": ["HORIZON-CL2-2027-X"], "title": ["Open call for culture"]}},
+            # Erasmus+ codes also contain "-HEI-" (higher-education institutions): not EIT HEI.
+            {"metadata": {"identifier": ["ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR"], "title": ["ERASMUS-JMO-2027-CHAIR"]}},
         ]
         state = {"seen": {}, "last_run": None}
         _, (_, summary, _), _ = track.run(hits, state)
@@ -364,6 +366,7 @@ class TrackTest(unittest.TestCase):
         self.assertIn("`HORIZON-EIT-2027-HEI-01`", summary)
         self.assertIn("## Kaskad fonlama (FSTP) çağrıları (1)", summary)
         self.assertNotIn("HORIZON-CL2-2027-X", summary)
+        self.assertNotIn("ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR", summary)
         self.assertIn("Taranan programlar: Horizon Europe 3 · Kaskad (FSTP) 1", summary)
 
 
